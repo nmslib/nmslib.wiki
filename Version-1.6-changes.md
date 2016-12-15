@@ -1,4 +1,4 @@
-Here are the list of changes for the version 1.6:
+Here are the list of changes for the version 1.6 (manual **isn't updated yet**):
 
 We especially thank the following people for the fixes: 
 * Bileg Naidan (@bileg)
